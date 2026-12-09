@@ -39,6 +39,7 @@ about:
   license: LGPL-2.1
   license_file: COPYING.LESSER
   summary: Unit testing framework for C
+  dev_url: https://github.com/libcheck/check
 
 extra:
   recipe-maintainers:
