@@ -25,6 +25,7 @@ requirements:
     - libtool
     - pkg-config
     - gnuconfig  # [unix]
+    - {{ stdlib('c') }}
     - {{ compiler('c') }}
   host:
     - texinfo
