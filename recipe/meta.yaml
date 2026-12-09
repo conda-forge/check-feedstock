@@ -36,7 +36,7 @@ test:
 
 about:
   home: http://libcheck.github.io/check/
-  license: LGPL-2.1
+  license: LGPL-2.1-or-later
   license_file: COPYING.LESSER
   summary: Unit testing framework for C
   dev_url: https://github.com/libcheck/check
