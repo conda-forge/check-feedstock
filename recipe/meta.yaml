@@ -23,8 +23,8 @@ requirements:
     - automake
     - make
     - libtool
-    - pkg-config
-    - gnuconfig  # [unix]
+    - pkgconf
+    - gnuconfig
     - {{ stdlib('c') }}
     - {{ compiler('c') }}
   host:
