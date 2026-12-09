@@ -15,7 +15,7 @@ source:
     - 322-ppc64le_test_tolerance.patch
 
 build:
-  number: 1
+  number: 2
   skip: true  # [win]
 
 requirements:
