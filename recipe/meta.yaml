@@ -15,7 +15,7 @@ source:
     - 322-ppc64le_test_tolerance.patch
 
 build:
-  number: 1
+  number: 2
   skip: true  # [win]
 
 requirements:
@@ -23,8 +23,9 @@ requirements:
     - automake
     - make
     - libtool
-    - pkg-config
-    - gnuconfig  # [unix]
+    - pkgconf
+    - gnuconfig
+    - {{ stdlib('c') }}
     - {{ compiler('c') }}
   host:
     - texinfo
@@ -35,9 +36,10 @@ test:
 
 about:
   home: http://libcheck.github.io/check/
-  license: LGPL-2.1
+  license: LGPL-2.1-or-later
   license_file: COPYING.LESSER
   summary: Unit testing framework for C
+  dev_url: https://github.com/libcheck/check
 
 extra:
   recipe-maintainers:
